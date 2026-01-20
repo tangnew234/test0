@@ -1,0 +1,19 @@
+name: demo00
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  hello-world:
+
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: 系统信息
+      run: |
+        echo "当前系统: $(uname -a)"
+        echo "当前目录：$(pwd)"
+        echo "当前时间：$(date)"
